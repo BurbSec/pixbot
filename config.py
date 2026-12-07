@@ -22,6 +22,6 @@ WEBP_QUALITY = 80
 
 # Fallback if GitHub API unavailable at startup
 FALLBACK_LOCATIONS = [
-    'cigarsec', 'east', 'galway', 'lasvegas', 'mke', 'mpls',
+    'cigarsec', 'east', 'galway', 'lasvegas', 'mke', 'mpls-n', 'mpls-s',
     'north', 'northwest', 'pilsen', 'prime', 'south', 'southbend', 'west'
 ]
